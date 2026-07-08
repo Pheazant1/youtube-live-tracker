@@ -1,0 +1,16 @@
+{
+  "name": "youtube-live-tracker",
+  "version": "1.0.0",
+  "description": "Quota-efficient tracker for which YouTube channels are live right now",
+  "author": "Pheazant1",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/tracker.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "check": "node --env-file=.env src/cli.js"
+  }
+}
